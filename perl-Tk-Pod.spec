@@ -7,13 +7,13 @@
 Summary:	Tk::Pod - Pod browser toplevel widget
 Summary(pl.UTF-8):	Tk::Pod - widget do przeglądania Pod
 Name:		perl-Tk-Pod
-Version:	0.9939
-Release:	2
+Version:	0.9943
+Release:	1
 # same as perl
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/Tk/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	a8aac5996c584abac1b05115c4684fd0
+# Source0-md5:	62c7493855779bddec34e8bf1769b303
 URL:		http://search.cpan.org/dist/Tk-Pod/
 BuildRequires:	perl-Pod-Simple
 BuildRequires:	perl-Tk
